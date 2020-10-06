@@ -7,7 +7,7 @@
 `docker run --gpus all -it --rm -v `pwd`/<DIR>:/home/<DIR> <IMG_NAME>:<TAG_NAME>  bash`
 
 ## Detach the container that run in -it mode
-Ctrl + p , Ctrl + Q
+Ctrl + P , Ctrl + Q
 
 ## Detach the container that run in -it mode
 `docker attach CONTAINER_NAME`
