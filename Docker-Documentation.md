@@ -4,7 +4,7 @@
 `docker build -t <IMG_NAME>:<TAG_NAME> . --no-cache=true`
 
 ## Run Docker container
-`docker run --gpus all -it --rm -v `pwd`/<DIR>:/home/<DIR> <IMG_NAME>:<TAG_NAME>  bash`
+`docker run --gpus all -it --rm -v $PWD/<DIR>:/home/<DIR> <IMG_NAME>:<TAG_NAME>  bash`
 
 ## Detach the container that run in -it mode
 Ctrl + P , Ctrl + Q
