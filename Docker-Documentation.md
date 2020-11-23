@@ -36,4 +36,5 @@ Add `--network --host` while running the container
 ## Enable forwarding from Docker containers to the outside world
 In the host machine do, <br>
 `sudo sysctl net.ipv4.conf.all.forwarding=1`
+
 `sudo iptables -P FORWARD ACCEPT`
